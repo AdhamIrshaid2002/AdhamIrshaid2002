@@ -43,11 +43,10 @@ Through **KHWARIZMI CODE**, I focus on turning real-world problems into intuitiv
       <h3>01 / 🛒 Dokanti — دكانتي</h3>
       <p><strong>Retail Management &amp; Point of Sale</strong></p>
       <p>A simple retail system for grocery stores and small businesses. It brings sales, inventory, purchases, customer debts, expenses, and profit reports into a single interface.</p>
-      <p>Features include barcode scanning, product import from Excel and CSV, separate store accounts, multiple branches, and offline support during an open session.</p>
-      <p><code>C#</code> <code>ASP.NET Core</code> <code>.NET 10</code> <code>JavaScript</code> <code>PWA</code> <code>IndexedDB</code></p>
-      <p><strong>Status:</strong> MVP · Deployment pending</p>
-      <p><a href="https://github.com/AdhamIrshaid2002/Dokanti">↗ GitHub repository</a></p>
-      <!-- When the public demo is ready, add its verified URL here: <p><a href="YOUR_DOKANTI_URL">↗ Live demo</a></p> -->
+      <p>Features include barcode scanning, Excel and CSV product import, separate store accounts, multiple branches, subscription management, and offline support during an open session.</p>
+      <p><code>C#</code> <code>ASP.NET Core</code> <code>.NET 10</code> <code>SQL Server</code> <code>JavaScript</code> <code>IndexedDB</code></p>
+      <p><strong>Status:</strong> Deployed · SQL Server edition · Testing</p>
+      <p><a href="https://dokanti.runasp.net/">↗ Open application</a> · <a href="https://github.com/AdhamIrshaid2002/Dokanti">GitHub repository</a></p>
     </td>
     <td width="50%" valign="top">
       <h3>02 / 🐑 Sheep Farm Manager — إدارة الأغنام</h3>
