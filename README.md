@@ -46,7 +46,6 @@ Through **KHWARIZMI CODE**, I focus on turning real-world problems into intuitiv
       <p>Features include barcode scanning, product import from Excel and CSV, separate store accounts, multiple branches, and offline support during an open session.</p>
       <p><code>C#</code> <code>ASP.NET Core</code> <code>.NET 10</code> <code>JavaScript</code> <code>PWA</code> <code>IndexedDB</code></p>
       <p><strong>Status:</strong> MVP · Deployment pending</p>
-      <p><a href="https://github.com/AdhamIrshaid2002/Dokanti">↗ GitHub repository</a></p>
       <!-- When the public demo is ready, add its verified URL here: <p><a href="YOUR_DOKANTI_URL">↗ Live demo</a></p> -->
     </td>
     <td width="50%" valign="top">
@@ -55,7 +54,7 @@ Through **KHWARIZMI CODE**, I focus on turning real-world problems into intuitiv
       <p>A web application designed to help farm owners organize livestock records, barns, vaccinations, births, expenses, sales, and inventory.</p>
       <p>The system brings daily farm operations together with role-based access and structured data management.</p>
       <p><code>C#</code> <code>ASP.NET Core MVC</code> <code>SQL Server</code> <code>EF Core</code></p>
-      <p><a href="https://ganams.runasp.net/">↗ Open application</a> · <a href="https://github.com/AdhamIrshaid2002/SheepFarmManager">GitHub repository</a></p>
+      <p><strong>Project link:</strong> <a href="https://ganams.runasp.net/">↗ Open application</a></p>
     </td>
   </tr>
   <tr>
@@ -65,27 +64,11 @@ Through **KHWARIZMI CODE**, I focus on turning real-world problems into intuitiv
       <p>A management system designed for broiler poultry farms, with separate customer accounts and controlled access to farm or barn records.</p>
       <p>The project focuses on simplifying farm operations and organizing management data for business owners.</p>
       <p><code>C#</code> <code>ASP.NET Core MVC</code> <code>SQL Server</code> <code>EF Core</code></p>
-      <p><a href="https://github.com/AdhamIrshaid2002/DAWAJEN">↗ GitHub repository</a></p>
-      <!-- Add the confirmed live application URL here: <p><a href="YOUR_DAWAJEN_LIVE_URL">↗ Open application</a></p> -->
+      <p><strong>Status:</strong> In development</p>
+      <!-- Add a verified public project URL here when available. -->
     </td>
     <td width="50%" valign="top">
-      <h3>04 / 🌭 CornDog — كورن دوج</h3>
-      <p><strong>Food Business Management</strong></p>
-      <p>A web-based management system for CornDog Jenin, designed around the daily needs of a food business.</p>
-      <p><code>C#</code> <code>ASP.NET Core</code> <code>HTML</code> <code>CSS</code></p>
-      <p><a href="https://corndogjenin.runasp.net/">↗ Project website</a> · <a href="https://github.com/AdhamIrshaid2002/CornDog">GitHub repository</a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>05 / 📱 Prison Management System</h3>
-      <p><strong>Mobile Application Development</strong></p>
-      <p>A management application developed using Flutter and Dart.</p>
-      <p><code>Flutter</code> <code>Dart</code></p>
-      <p><a href="https://github.com/AdhamIrshaid2002/Prison-Management-System">↗ GitHub repository</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>06 / 💻 KHWARIZMI CODE — خوارزمي كود</h3>
+      <h3>04 / 💻 KHWARIZMI CODE — خوارزمي كود</h3>
       <p><strong>Software Solutions &amp; Digital Products</strong></p>
       <p>A software brand focused on practical digital solutions for businesses, including management systems, retail software, websites, and custom applications.</p>
       <p>Our goal is to simplify business operations through accessible software and thoughtful user experiences.</p>
